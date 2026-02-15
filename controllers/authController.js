@@ -38,6 +38,7 @@ const signup = async (req, res) => {
                 fileName: `avatar_${Date.now()}.jpg`,
                 folder: "/music-player",
             });
+            avatarUrl = uploadResponse.url;
         }
 
         const user = await User.create({
